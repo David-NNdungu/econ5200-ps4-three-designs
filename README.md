@@ -17,6 +17,3 @@ Open the notebook in Google Colab and select **Runtime → Restart session and r
 
 For local Python, install `requirements.txt` and run the notebook from this folder. To check the module alone, run `python src/identification.py`.
 
-## Submission
-
-Upload the notebook, `ai-appendix.md` and `src/identification.py` on Canvas. Keep these files under `Problem Set 4/` in my GitHub portfolio. The final notebook code cell traces every planted parameter and memo number to its source.
